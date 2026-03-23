@@ -1,0 +1,71 @@
+/* Estiliza o corpo inteiro da página */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(assets/guto.png);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Estiliza o "cartão" branco onde ficam os campos */
+.calculadora {
+    background-color: rgba(255, 255, 255, 0.212);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+}
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+/* Estiliza os rótulos */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Estiliza as caixas de digitação */
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Estiliza o botão azul */
+button {
+    width: 100%;                    
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Estiliza a caixa de resultado */
+#resultado {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px dashed #ccc;
+}
